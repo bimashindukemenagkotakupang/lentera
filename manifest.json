@@ -1,0 +1,19 @@
+{
+  "name": "LENTERA – Layanan Keagamaan Terintegrasi",
+  "short_name": "LENTERA",
+  "description": "Portal resmi layanan keagamaan terintegrasi Bimas Hindu Kantor Kementerian Agama Kota Kupang.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#1b4d3e",
+  "icons": [
+    {
+      "src": "favicon-padmasastra-garis-emas.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
